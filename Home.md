@@ -1,1 +1,1 @@
-Welcome to the - wiki!
+Welcome! This repository hosts a personal collection of essays, reflections, and commentary written by HtinLinn@MRDA@BNRA. This is not a software project. The repository's Wiki serves as a long-form writing space — currently home to 46 pages — covering personal reflections, social commentary, and political analysis related to the ongoing situation in Myanmar. All content is written in Burmese (Myanmar language).
